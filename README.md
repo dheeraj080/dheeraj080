@@ -3,7 +3,7 @@ Backend Developer • GitHub Profile README
 Tip: Keep it skimmable. Make sure links work. Add numbers + outcomes.
 -->
 
-<h1 align="center">Hi, I'm <YOUR_NAME> 👋</h1>
+<h1 align="center">Hi, I'm Dheeraj 👋</h1>
 <p align="center">
   Backend Developer • APIs • Databases • Distributed Systems
 </p>
