@@ -1,125 +1,111 @@
-<!--
-Backend Developer • GitHub Profile README
-Tip: Keep it skimmable. Make sure links work. Add numbers + outcomes.
--->
-
 <h1 align="center">Hi, I'm Dheeraj 👋</h1>
 <p align="center">
-  Backend Developer • APIs • Databases • Distributed Systems
+  Backend Developer • Microservices • APIs • Distributed Systems
 </p>
-
 <p align="center">
-  <a href="https://your-portfolio.com">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/your-handle">LinkedIn</a> •
-  <a href="mailto:you@email.com">Email</a> •
-  <a href="https://twitter.com/your-handle">X</a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">LinkedIn</a> •
+  <a href="mailto:kambledheerajkumar@gmail.com">Email</a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I’m a backend developer focused on building reliable systems: clean APIs, scalable services, and well-designed data models.
+I'm a final-year Computer Engineering student who builds backend systems end-to-end — from API design to containerized deployment. I like working across the stack of a service: the data model, the business logic, the auth layer, and the infra that holds it together.
 
-- 🔭 Currently working on: **<PROJECT / DOMAIN>**
-- 🌱 Learning: **<TOPICS e.g., System Design, Kubernetes, Kafka>**
-- 💬 Ask me about: **Node.js/Java/Python, REST/GraphQL, SQL/NoSQL, caching, auth**
-- 📫 Reach me: **you@email.com**
-- ⚡ Fun: **<something human>**
+- 🔭 Currently working on: **Expense Tracker — a fully working polyglot microservices system**
+- 🌱 Learning: **System Design, Kafka, distributed tracing**
+- 💬 Ask me about: **Java, Go, Python, REST APIs, microservices, Docker, MySQL**
+- 📫 Reach me: **kambledheerajkumar@gmail.com**
+- ⚡ Fun fact: **I also train for strength — same mindset as backend engineering: consistency compounds**
 
 ---
 
 ## 🧰 Tech Stack
 
-**Languages:** `Java` `TypeScript` `Python` `Go`  
-**Backend:** `Spring Boot` / `Node.js` / `FastAPI` / `Express`  
-**Databases:** `PostgreSQL` `MySQL` `MongoDB` `Redis`  
-**Messaging:** `Kafka` `RabbitMQ`  
-**Infra:** `Docker` `Kubernetes` `Nginx` `Linux`  
-**Cloud:** `AWS` / `GCP` / `Azure`  
-**Testing:** `JUnit` / `pytest` / `Jest`  
-**Tools:** `Git` `CI/CD` `OpenAPI` `Swagger`
+**Languages:** `Java` `Go` `Python` `SQL` `Dart`  
+**Backend:** `Spring Boot` `REST APIs` `Microservices`  
+**Databases:** `MySQL` `PostgreSQL` `NoSQL`  
+**Infra:** `Docker` `Git` `Jenkins` `Ansible` `Terraform`  
+**Cloud:** `AWS` `Azure` `OpenShift`  
+**ML / Other:** `TensorFlow/Keras` `Tesseract OCR` `Flutter`
 
 ---
 
 ## 📌 Featured Projects
 
-### 1) <PROJECT_NAME> — <1 line value proposition>
-**What it is:** <Short description>  
-**Impact:** <Numbers if possible — e.g., reduced latency 35%, handled 10k req/min>  
-**Tech:** `<stack>`  
-**Links:** [Repo](https://github.com/<you>/<repo>) • [Docs](https://...) • [Demo](https://...)
+### 1) Expense Tracker — automatic expense tracking across Gmail, SMS, and receipts
+
+**What it is:** A fully working personal finance system built on a polyglot microservice architecture. Pulls real transactions from 3 sources automatically — no manual entry.  
+**Impact:** Tracks real expenses across 3 live sources; OCR pipeline processes receipt images end-to-end  
+**Tech:** `Java` `Go` `Python` `Docker` `MySQL` `Tesseract OCR` `Gmail API`  
+**Links:** [Repo](https://github.com/dheeraj080/expense-tracker)
 
 **Highlights**
-- ✅ <e.g., Designed REST API with JWT + RBAC>
-- ✅ <e.g., Optimized queries (indexes + EXPLAIN) to reduce response time>
-- ✅ <e.g., Added caching layer with Redis>
+- ✅ Java service handles the core API; Go service handles high-throughput request routing; Python service owns OCR and data parsing
+- ✅ Gmail API + SMS parsing extracts and categorizes transactions automatically
+- ✅ Tesseract OCR pipeline ingests receipt images and feeds structured data into MySQL
+- ✅ All services containerized with Docker — loosely coupled, independently deployable
 
 ---
 
-### 2) <PROJECT_NAME> — <1 line value proposition>
-**What it is:** <Short description>  
-**Impact:** <Numbers/outcomes>  
-**Tech:** `<stack>`  
-**Links:** [Repo](https://github.com/<you>/<repo>) • [Docs](https://...)
+### 2) Backend API Gateway — high-concurrency request router in Go
+
+**What it is:** A lightweight API gateway for routing traffic across internal microservices, built to handle real load.  
+**Impact:** Handles **10,000+ requests/sec** using Go's goroutine model  
+**Tech:** `Go` `JWT`  
+**Links:** [Repo](https://github.com/dheeraj080/api-gateway)
 
 **Highlights**
-- ✅ <e.g., Event-driven architecture with Kafka>
-- ✅ <e.g., Idempotency + retries + dead-letter queue>
+- ✅ JWT-based authentication middleware — drop in and secure any service immediately
+- ✅ Per-service request validation with clean separation of routing, auth, and logging layers
+- ✅ Designed for extensibility — add new routes or middleware without touching core logic
 
 ---
 
-### 3) <PROJECT_NAME> — <1 line value proposition>
-**What it is:** <Short description>  
-**Impact:** <Numbers/outcomes>  
-**Tech:** `<stack>`  
-**Links:** [Repo](https://github.com/<you>/<repo>)
+### 3) Crop Disease & Pesticide Prediction App — on-device crop diagnosis for farmers
+
+**What it is:** A cross-platform mobile app that diagnoses crop diseases from leaf photos and recommends pesticides — works fully offline.  
+**Impact:** **95% accuracy** on validation dataset; runs on-device with zero internet dependency  
+**Tech:** `Flutter` `TensorFlow/Keras` `CNN`  
+**Links:** [Repo](https://github.com/dheeraj080/crop-disease-prediction)
 
 **Highlights**
-- ✅ <e.g., Background jobs + rate limiting>
-- ✅ <e.g., Observability with logs/metrics/tracing>
+- ✅ CNN image classifier trained with TensorFlow/Keras on labelled leaf disease dataset
+- ✅ Full Flutter mobile app — cross-platform, no backend required
+- ✅ Pesticide recommendations served instantly based on detected disease class
 
 ---
 
 ## 🧠 Backend Patterns I Use
 
-- **API design:** REST, versioning, pagination, rate limiting, OpenAPI
-- **Auth:** JWT, OAuth2, RBAC, session management
-- **Data:** normalization, indexing, transactions, migrations
-- **Performance:** caching, batching, connection pooling
-- **Reliability:** retries, timeouts, circuit breakers, idempotency
-- **Observability:** structured logs, metrics, tracing, alerts
+- **API design:** REST, clean resource modelling, versioning, error handling
+- **Auth:** JWT, middleware-based validation, per-service access control
+- **Data:** schema design, indexing, transactions, multi-category querying
+- **Infra:** Docker containerization, service isolation, inter-service communication
+- **Performance:** goroutine-based concurrency, connection pooling, efficient queries
+- **Pipelines:** OCR ingestion, external API integration, automated data extraction
 
 ---
 
-## 📊 GitHub Stats (optional)
+## 📊 GitHub Stats
 
-<!-- You can remove this section if you prefer a cleaner README -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=<YOUR_GITHUB_USERNAME>&show_icons=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_GITHUB_USERNAME>&layout=compact" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dheeraj080&show_icons=true&theme=default" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj080&layout=compact&theme=default" height="150" />
 </p>
 
 ---
 
-## 🧪 What I’m Building Next
+## 🧪 What I'm Building Next
 
-- <Idea 1: e.g., microservice + kafka + redis + postgres>
-- <Idea 2: e.g., auth service with OAuth + refresh tokens>
-- <Idea 3: e.g., system design case study repo>
+- Auth service with OAuth2, refresh tokens, and RBAC from scratch
+- Adding Kafka-based event streaming to the Expense Tracker
+- System design case study repo — documented breakdowns of real architectures
 
 ---
 
 ## 📫 Contact
 
-- Email: **you@email.com**
-- LinkedIn: **https://linkedin.com/in/your-handle**
-- Portfolio: **https://your-portfolio.com**
-
----
-
-### ✅ Quick Checklist (so this README actually helps you get hired)
-- Add **3 pinned repos** that match backend roles
-- Each project has: **problem → approach → impact → how to run**
-- Include **real numbers** (latency, throughput, cost, users, etc.)
-- Add **system design diagram** (even a simple one) in each project
+- Email: **kambledheerajkumar@gmail.com**
+- LinkedIn: **https://linkedin.com/in/YOUR-LINKEDIN-USERNAME**
