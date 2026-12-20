@@ -97,6 +97,14 @@ I'm a final-year Computer Engineering student who builds backend systems end-to-
 
 ---
 
+## 🟩 3D Contribution Graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" />
+</p>
+
+---
+
 ## 🧪 What I'm Building Next
 
 - Auth service with OAuth2, refresh tokens, and RBAC from scratch
