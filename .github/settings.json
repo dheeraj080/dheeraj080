@@ -2,16 +2,16 @@
   "type": "normal",
   "fileName": "profile-night-green.svg",
   "backgroundColor": "#0d1117",
-  "foregroundColor": "#c9d1d9",
-  "strongColor": "#39d353",
-  "weakColor": "#484f58",
+  "foregroundColor": "#e6edf3",
+  "strongColor": "#58a6ff",
+  "weakColor": "#6e7681",
   "radarColor": "#39d353",
   "growingAnimation": true,
   "contribColors": [
     "#161b22",
     "#0e4429",
-    "#006d32",
-    "#26a641",
+    "#196c2e",
+    "#2ea043",
     "#39d353"
   ]
 }
