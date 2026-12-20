@@ -91,8 +91,8 @@ I'm a final-year Computer Engineering student who builds backend systems end-to-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dheeraj080&show_icons=true&theme=default" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj080&layout=compact&theme=default" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dheeraj080&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj080&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" height="150" />
 </p>
 
 ---
@@ -100,7 +100,11 @@ I'm a final-year Computer Engineering student who builds backend systems end-to-
 ## 🟩 3D Contribution Graph
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+  </picture>
 </p>
 
 ---
