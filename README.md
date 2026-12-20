@@ -88,24 +88,23 @@ I'm a final-year Computer Engineering student who builds backend systems end-to-
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity & Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dheeraj080&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj080&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" height="150" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dheeraj080&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=39d353&text_color=c9d1d9&ring_color=39d353" height="155" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj080&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="155" />
+</div>
 
----
+<br />
 
-## 🟩 3D Contribution Graph
-
-<p align="center">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+    <img alt="Dheeraj's 3D Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" width="95%" />
   </picture>
-</p>
+</div>
 
 ---
 
